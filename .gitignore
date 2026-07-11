@@ -1,0 +1,20 @@
+# Entorno virtual
+.venv/
+
+# Base de datos SQLite
+*.db
+*.sqlite3
+
+# Bytecode / cache de Python
+__pycache__/
+*.pyc
+
+# Cache de pytest
+.pytest_cache/
+
+# Entornos / variables
+.env
+
+# Editores
+.vscode/
+.idea/
